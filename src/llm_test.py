@@ -18,3 +18,5 @@ print(response.content)
 
 
 str1 = "intentionally introduced for the conflict"
+
+str3 = " this line added in master branch "
