@@ -8,6 +8,7 @@ wheels/
 
 .env
 chroma_store
+src/llm_test.py
 
 
 # Virtual environments
